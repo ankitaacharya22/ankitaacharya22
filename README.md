@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Ankita Acharya 👋
+# Hi, I'm Ankita Acharya 👋 [![Live Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-008080?style=for-the-badge&logo=githubpages&logoColor=white)](https://ankitaacharya22.github.io/ankita.github.io/)
 ### People Analytics & HR Operations Specialist | MBA in Business Analytics
 
 *Turning workforce data, recruitment funnels, and HRIS records into executive decisions.*
