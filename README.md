@@ -23,6 +23,38 @@ I am a **People Analytics & HR Operations Specialist** with hands-on experience 
 
 ---
 
+### 📊 Dashboard Showcase — Recruitment & Diversity Funnel Tracker
+
+- **Source ROI:** Referral leads on speed and conversion (**10.48%** hire rate, **81.48%** offer acceptance, **37.05** avg days to hire) vs. Agency (**5.06%** hire rate).
+- **Bottlenecks:** Engineering (**7.46%**) and Operations (**6.67%**) drive the highest withdrawal rates.
+- **Equity Parity:** Balanced final hire counts across Male (**53**) and Female (**53**) candidates out of 1,520 total applicants.
+
+<table width="100%">
+  <tr>
+    <th align="center" width="33.33%">1. Executive Hiring Overview</th>
+    <th align="center" width="33.33%">2. Source Effectiveness & Bottlenecks</th>
+    <th align="center" width="33.33%">3. Diversity & Equity Parity</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://raw.githubusercontent.com/ankitaacharya22/HR_Analytics/main/01_executive_overview.png"><img src="https://raw.githubusercontent.com/ankitaacharya22/HR_Analytics/main/01_executive_overview.png" alt="Executive Hiring Overview" width="100%" /></a></td>
+    <td align="center"><a href="https://raw.githubusercontent.com/ankitaacharya22/HR_Analytics/main/02_executive_overview.png"><img src="https://raw.githubusercontent.com/ankitaacharya22/HR_Analytics/main/02_executive_overview.png" alt="Source Effectiveness & Bottlenecks" width="100%" /></a></td>
+    <td align="center"><a href="https://raw.githubusercontent.com/ankitaacharya22/HR_Analytics/main/03_executive_overview.png"><img src="https://raw.githubusercontent.com/ankitaacharya22/HR_Analytics/main/03_executive_overview.png" alt="Diversity & Equity Parity" width="100%" /></a></td>
+  </tr>
+</table>
+
+<sub>*Click any dashboard preview above to view it at full resolution.*</sub>
+
+---
+
+### 📌 Featured Projects
+
+| Project | Tools | Highlights | Links |
+| :--- | :--- | :--- | :--- |
+| **Recruitment & Diversity Funnel Tracker** | SQL · Python · Looker Studio | 3-page executive tracker analyzing **1,520 candidate records** (116 hires) across funnel conversion, source ROI, withdrawal bottlenecks (Eng 7.46%, Ops 6.67%), and gender/demographic parity. | [Live Dashboard](YOUR_LOOKER_STUDIO_LINK) · [Repo](https://github.com/ankitaacharya22/HR_Analytics) |
+| **HR Workforce & Attrition Dashboard** | Looker Studio · Google Sheets | Interactive workforce monitor tracking active headcount (285), attrition rate (20.83%), and avg salary (14.38 LPA) with department & location slicers. | [Live Dashboard](YOUR_ATTRITION_DASHBOARD_LINK) |
+
+---
+
 ### 📈 Career Impact Highlights
 | Metric | Impact | Domain |
 | :--- | :--- | :--- |
@@ -46,25 +78,6 @@ I am a **People Analytics & HR Operations Specialist** with hands-on experience 
 
 **HR Operations & Domain**  
 `Workforce & Headcount Forecasting` · `Attrition & Retention Modeling` · `Recruitment Funnel Analytics` · `Compensation Benchmarking` · `HRIS Data Governance` · `ATS & LinkedIn Recruiter` · `Boolean Search`
-
----
-
-### 📌 Featured Projects
-
-| Project | Tools | Highlights | Links |
-| :--- | :--- | :--- | :--- |
-| **Recruitment & Diversity Funnel Tracker** | SQL · Looker Studio · Power BI | 3-page executive tracker analyzing **1,520 candidate records** (116 hires) across funnel conversion, source ROI, withdrawal bottlenecks (Eng 7.46%, Ops 6.67%), and gender/demographic parity. | [Live Dashboard](YOUR_LOOKER_STUDIO_LINK) · [Repo](YOUR_REPO_LINK) |
-| **HR Workforce & Attrition Dashboard** | Looker Studio · Google Sheets | Interactive workforce monitor tracking active headcount (285), attrition rate (20.83%), and avg salary (14.38 LPA) with department & location slicers. | [Live Dashboard](YOUR_ATTRITION_DASHBOARD_LINK) |
-
-<details>
-<summary><b>📸 Click to preview Recruitment & Diversity Funnel Tracker insights</b></summary>
-
-- **Source ROI:** Referral leads on speed and conversion (**10.48%** hire rate, **81.48%** offer acceptance, **37.05** avg days to hire) vs. Agency (**5.06%** hire rate).
-- **Bottlenecks:** Engineering (**7.46%**) and Operations (**6.67%**) drive the highest withdrawal rates.
-- **Equity Parity:** Balanced final hire counts across Male (**53**) and Female (**53**) candidates out of 1,520 total applicants.
-- *(Drop your Page 1 / Page 2 / Page 3 screenshot image links right here!)*
-
-</details>
 
 ---
 
